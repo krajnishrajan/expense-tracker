@@ -1,4 +1,4 @@
-// IndexedDB Database Manager for Expense Tracker
+// IndexedDB Database Manager for Expense Tracker 
 class ExpenseTrackerDB {
     constructor() {
         this.dbName = 'ExpenseTrackerDB';
